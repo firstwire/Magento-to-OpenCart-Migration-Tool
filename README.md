@@ -6,7 +6,7 @@ Once converted, you simply import the new CSV files into your OpenCart MySQL dat
 
 OpenCart does not provide a built-in option to import products, orders, or customers. Since most third-party import extensions are paid, we import the data directly into the OpenCart database by running the migration script. 
 
-Please see the detailed instructions at:
+Please see the detailed instructions at: **https://firstwireapp.com/blog/magento-to-opencart-migration-free-tool/**
 
 
 Please see the code and complete guide below.
